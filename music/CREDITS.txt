@@ -1,0 +1,15 @@
+Holiday Bowling's music (test mode)
+
+All by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0
+(http://creativecommons.org/licenses/by/4.0/). Unchanged MP3s from incompetech.com, renamed.
+
+File            Piece                    Where it plays
+hub.mp3         "Up on a Housetop"       the Holiday Fair (the hub)
+candy.mp3       "Jingle Bells"           Candy Country
+kenya.mp3       "Tafi Maradi (no voice)" Mountains: Kenya
+india.mp3       "Vadodora Chill Mix"     Mountains: India
+brazil.mp3      "Samba Isobel"           Jungle & Desert: Brazil
+australia.mp3   "Lord of the Rangs"      Jungle & Desert: Australia
+
+Each: Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License,
+http://creativecommons.org/licenses/by/4.0/
